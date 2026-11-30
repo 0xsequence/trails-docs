@@ -12,8 +12,8 @@ importers:
         specifier: latest
         version: 2.3.47(ethers@6.17.0)
       js-yaml:
-        specifier: ^4.1.0
-        version: 4.3.2
+        specifier: ^5.4.1
+        version: 5.4.1
       mintlify:
         specifier: 4.3.85
         version: 4.3.85
@@ -552,8 +552,8 @@ packages:
     resolution: {integrity: sha512-CY6crGq313MX8GkwvB7tzgp99vjQxY1++5y10/BKN/GUfHqWaOGQMNZkBvqSzsZKWk/ijwHlWzzkLulsGHhjWQ==}
     hasBin: true
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@5.4.1:
+    resolution: {integrity: sha512-28R/k+NAjeuf7+CKlTxWZVExJGwVVLwY06DgEnOMz2gEpfNkDcD7QvyiVPT0xy0XXhU8vHsd4Ot42OOPdJG7dQ==}
     hasBin: true
 
   keytar@7.9.0:
@@ -1128,7 +1128,7 @@ snapshots:
       argparse: 2.0.1
     optional: true
 
-  js-yaml@4.3.2:
+  js-yaml@5.4.1:
     dependencies:
       argparse: 2.0.1
 
