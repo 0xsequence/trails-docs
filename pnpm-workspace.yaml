@@ -4,5 +4,8 @@ minimumReleaseAge: 10080 # 60 * 24 * 7 = do not install package releases that ar
 # DO NOT REMOVE OR MODIFY minimumReleaseAge without approval
 
 allowBuilds:
+  '@parcel/watcher': false
+  esbuild: false
+  keytar: false
   puppeteer: true
   sharp: true

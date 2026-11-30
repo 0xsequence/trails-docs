@@ -14,7 +14,7 @@
   "dependencies": {
     "@0xsequence/network": "latest",
     "js-yaml": "^4.1.0",
-    "mintlify": "4.2.213"
+    "mintlify": "4.3.85"
   },
   "engines": {
     "node": ">=16.0.0"
