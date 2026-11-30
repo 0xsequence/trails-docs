@@ -9,3 +9,7 @@ allowBuilds:
   keytar: false
   puppeteer: true
   sharp: true
+
+overrides:
+  'sharp@>=0.33.0 <0.35.5': '0.35.5'
+  'js-yaml@>=4.0.0 <4.3.2': '>=4.3.2 <5'
