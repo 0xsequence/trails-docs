@@ -6,6 +6,7 @@ settings:
 
 overrides:
   sharp@>=0.33.0 <0.35.5: 0.35.5
+  js-yaml@>=4.0.0 <4.3.2: '>=4.3.2 <5'
 
 importers:
 
@@ -15,7 +16,7 @@ importers:
         specifier: latest
         version: 2.3.47(ethers@6.17.0)
       js-yaml:
-        specifier: ^4.1.0
+        specifier: '>=4.3.2 <5'
         version: 4.3.2
       mintlify:
         specifier: 4.3.85
@@ -579,10 +580,6 @@ packages:
   js-base64@3.9.7:
     resolution: {integrity: sha512-UT2XYOCbXOXYoymbytretRDFnb6E6vYPqC1blehA/alnG6vRC0mNTQ6ijXYAPtiCG9o1FDNJXJvQtCwbChFDRQ==}
 
-  js-yaml@4.3.1:
-    resolution: {integrity: sha512-CY6crGq313MX8GkwvB7tzgp99vjQxY1++5y10/BKN/GUfHqWaOGQMNZkBvqSzsZKWk/ijwHlWzzkLulsGHhjWQ==}
-    hasBin: true
-
   js-yaml@4.3.2:
     resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
     hasBin: true
@@ -965,7 +962,7 @@ snapshots:
     dependencies:
       entities: 7.0.1
       esbuild: 0.25.12
-      js-yaml: 4.3.1
+      js-yaml: 4.3.2
       semver: 7.7.4
     optional: true
 
@@ -1170,11 +1167,6 @@ snapshots:
     optional: true
 
   js-base64@3.9.7: {}
-
-  js-yaml@4.3.1:
-    dependencies:
-      argparse: 2.0.1
-    optional: true
 
   js-yaml@4.3.2:
     dependencies:
