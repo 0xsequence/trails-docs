@@ -10,47 +10,47 @@ importers:
     dependencies:
       '@0xsequence/network':
         specifier: latest
-        version: 2.3.37(ethers@6.16.0)
+        version: 2.3.47(ethers@6.17.0)
       js-yaml:
         specifier: ^4.1.0
-        version: 4.1.1
+        version: 4.3.2
       mintlify:
         specifier: 4.3.85
         version: 4.3.85
 
 packages:
 
-  '@0xsequence/abi@2.3.37':
-    resolution: {integrity: sha512-aqboBliTJhZ+6g+TAffDuJrUspkPgH4oIIuV6RHoeXM95eniBfVxdhlqayFFBzDudO5aDmAIkDpNmCggMI5g0w==}
+  '@0xsequence/abi@2.3.47':
+    resolution: {integrity: sha512-GyyFIAsjgCmszFZXpsCqlb/H5K+XGcoprXwbsyYW6Yh68jBoqMcdHZoGCJvenp4AQQv0f9S65JwfWWmFioUieg==}
 
-  '@0xsequence/core@2.3.37':
-    resolution: {integrity: sha512-vGYzm1J7I+OaXBbK+VkUe3c5y/U4EdksnUWGOQ1cQFsww5Uq0LLqepT+f92WfXi0smqH4EJnARDWjLdZc1tr8w==}
+  '@0xsequence/core@2.3.47':
+    resolution: {integrity: sha512-78HdjEZdOXvHBph6JxExgzEaKusjpIuT6oobybxfrhs2Hwvmjlfbhxw+7eKu/iDrfHSQRX8lnoM3VOk07OH0rQ==}
     peerDependencies:
       ethers: '>=6'
 
-  '@0xsequence/indexer@2.3.37':
-    resolution: {integrity: sha512-SZHW3zfAfscL7LyKJVBEY+vnSCXu14igXZvYIrdHElV5bGkVB1otAn1VMvcQZPDaZc+hh3js3p1Vbpm4Z+O/mQ==}
+  '@0xsequence/indexer@2.3.47':
+    resolution: {integrity: sha512-l2Dytmoqn3XMzSIhl+YRd89dTuwmioQZHNH2bc+rQcxKHdW92vDPzPevqUoLnSZckKEqU80K4OQ7FK+Z4vb7Bw==}
 
-  '@0xsequence/network@2.3.37':
-    resolution: {integrity: sha512-L7q1FfNn9YfqZsoZfNaugox3oym75r5M6AZiUoGxWqSFbEomUu+M0ttWyuHS8MWGgriDT8+XRn7CKAGgHDyqQA==}
+  '@0xsequence/network@2.3.47':
+    resolution: {integrity: sha512-XFVqS8OAG83p2YzErPygjLVLFmM+Ojm/HlqP7AvRrrxPVzcATkt0vYBy2REBCPaOs377FdoVJz45xunIiLdOdA==}
     peerDependencies:
       ethers: '>=6'
 
-  '@0xsequence/relayer@2.3.37':
-    resolution: {integrity: sha512-SvSCnAz0kh+eScNWRFbBzg/pB//WCd8JP+kwQavSKwW7rKKK89xyMMWC0vYMtNvSQ8MvogkuxQvkFgpdfDkmNg==}
+  '@0xsequence/relayer@2.3.47':
+    resolution: {integrity: sha512-gaFbaPmBHpekZP8VNFYZJWEQa1skkDrMXd8epZMCMaJu0YbnppK36tIygolCqq43xawljMXTPHc5SO9oI9USDQ==}
     peerDependencies:
       ethers: '>=6'
 
-  '@0xsequence/utils@2.3.37':
-    resolution: {integrity: sha512-dYo61BsnjPLgazK7l3jCHaBCbCc0ugW5UpQGdURBdxuTgM++GFSdnoFkBpQ3CBStH60n2NqFpRwVwOp6yN9h9Q==}
+  '@0xsequence/utils@2.3.47':
+    resolution: {integrity: sha512-Ba8duix5klgd3QCVNak2r0EtjNhcf51ILHSTfEmru1hQXvUFAmhBgFyefaRAN2OP12aLJwHPfdmjbY+PTSHgSA==}
     peerDependencies:
       ethers: '>=6'
 
-  '@adraffy/ens-normalize@1.10.1':
-    resolution: {integrity: sha512-96Z2IP3mYmF1Xg2cDm8f1gWGf/HUVedQ3FMifV4kG/PQ4yEP51xDtRAEfhVNt5f/uzpNkZHwWQuUcu6D6K+Ekw==}
+  '@adraffy/ens-normalize@1.11.1':
+    resolution: {integrity: sha512-nhCBV3quEgesuf7c7KYfperqSS14T8bYuvJ8PcLJp6znkZpFc0AuW4qBtr8eKVyPPe/8RSr7sglCWPU5eaxwKQ==}
 
-  '@emnapi/runtime@1.7.1':
-    resolution: {integrity: sha512-PVtJr5CmLwYAU9PZDMITZoR5iAOShYREoR45EyyLrbntV50mdePTgUn4AmOw90Ifcj+x2kRjdzr1HP3RrNiHGA==}
+  '@emnapi/runtime@1.11.3':
+    resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
   '@esbuild/aix-ppc64@0.25.12':
     resolution: {integrity: sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA==}
@@ -498,8 +498,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  ethers@6.16.0:
-    resolution: {integrity: sha512-U1wulmetNymijEhpSEQ7Ct/P/Jw9/e7R1j5XIbPRydgV2DjLVMsULDlNksq3RQnFgKoLlZf88ijYtWEXcPa07A==}
+  ethers@6.17.0:
+    resolution: {integrity: sha512-BpyrpIPJ3ydEVow8zGaz1DuPS7YU8DcWxuBnY9a0UA/lvAPwrMr+EPXsfrul628SRaekPNeIM4UFh/91GWZang==}
     engines: {node: '>=14.0.0'}
 
   expand-template@2.0.3:
@@ -545,15 +545,15 @@ packages:
     resolution: {integrity: sha512-41Cifkg6e8TylSpdtTpeLVMqvSBEVzTttHvERD741+pnZ8ANv0004MRL43QKPDlK9cGvNp6NZWZUBlbGXYxxng==}
     engines: {node: '>=0.12.0'}
 
-  js-base64@3.7.8:
-    resolution: {integrity: sha512-hNngCeKxIUQiEUN3GPJOkz4wF/YvdUdbNL9hsBcMQTkKzboD7T/q3OYOuuPZLUE6dBxSGpwhk5mwuDud7JVAow==}
-
-  js-yaml@4.1.1:
-    resolution: {integrity: sha512-qQKT4zQxXl8lLwBtHMWwaTcGfFOZviOJet3Oy/xmGk2gZH677CJM9EvtfdSkgWcATZhj/55JZ0rmy3myCT5lsA==}
-    hasBin: true
+  js-base64@3.9.7:
+    resolution: {integrity: sha512-UT2XYOCbXOXYoymbytretRDFnb6E6vYPqC1blehA/alnG6vRC0mNTQ6ijXYAPtiCG9o1FDNJXJvQtCwbChFDRQ==}
 
   js-yaml@4.3.1:
     resolution: {integrity: sha512-CY6crGq313MX8GkwvB7tzgp99vjQxY1++5y10/BKN/GUfHqWaOGQMNZkBvqSzsZKWk/ijwHlWzzkLulsGHhjWQ==}
+    hasBin: true
+
+  js-yaml@4.3.2:
+    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
     hasBin: true
 
   keytar@7.9.0:
@@ -599,8 +599,8 @@ packages:
   once@1.4.0:
     resolution: {integrity: sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==}
 
-  picomatch@2.3.1:
-    resolution: {integrity: sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==}
+  picomatch@2.3.2:
+    resolution: {integrity: sha512-V7+vQEJ06Z+c5tSye8S+nHUfI51xoXIXjHQ99cQtKUkQqqO1kO/KCJUfZXuB47h/YBlDhah2H3hdUGXn8ie0oA==}
     engines: {node: '>=8.6'}
 
   prebuild-install@7.1.3:
@@ -609,8 +609,8 @@ packages:
     deprecated: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
     hasBin: true
 
-  pump@3.0.3:
-    resolution: {integrity: sha512-todwxLMY7/heScKmntwQG8CXVkWUOdYxIvY2s0VWAAMh/nd8SoYiRaKjlr7+iCs984f2P8zvrfWcDDYVb73NfA==}
+  pump@3.0.4:
+    resolution: {integrity: sha512-VS7sjc6KR7e1ukRFhQSY5LM2uBWAUPiOPa/A3mkKmiMwSmRFUITt0xuj+/lesgnCv+dPIEYlkzrcyXgquIHMcA==}
 
   rc@1.2.8:
     resolution: {integrity: sha512-y3bGgqKj3QBdxLbLkomlohkvsA8gdAiUQlSBJnBhfn+BPxg4bc62d8TcBW15wavDfgexCgccckhcZvywyQYPOw==}
@@ -623,13 +623,13 @@ packages:
   safe-buffer@5.2.1:
     resolution: {integrity: sha512-rp3So07KcdmmKbGvgaNxQSJr7bGVSVk5S9Eq1F+ppbRo70+YeaDxkw5Dd8NPN+GD6bjnYm2VuPuCXmpuYvmCXQ==}
 
-  semver@7.7.3:
-    resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
+  semver@7.7.4:
+    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
     engines: {node: '>=10'}
     hasBin: true
 
-  semver@7.7.4:
-    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -653,8 +653,8 @@ packages:
     resolution: {integrity: sha512-4gB8na07fecVVkOI6Rs4e7T6NOTki5EmL7TUduTs6bu3EdnSycntVJ4re8kgZA+wx9IueI2Y11bfbgwtzuE0KQ==}
     engines: {node: '>=0.10.0'}
 
-  tar-fs@2.1.5:
-    resolution: {integrity: sha512-OboTd8mmMhZDNPV+UjQcK9yKAatXu2aJ+r1w4im1Otd4M4fl2hwvdoXUxIYHFTHWK/3y3FarBP70v3vwmGlOxw==}
+  tar-fs@2.1.6:
+    resolution: {integrity: sha512-vsdruOmnweDIXJXWpfc5aszWMVOj6qFI+dXxNuprh6Kt+WrGJh1MQL/2xYUEzI3EX86o9b2Rop8ziIF5Ol/UoQ==}
 
   tar-stream@2.2.0:
     resolution: {integrity: sha512-ujeqbceABgwMZxEJnk2HDY2DlnUZ+9oEcb1KzTVfYHio0UE6dG71n60d8D2I4qNvleWrrXpmjpt7vZeF1LnMZQ==}
@@ -667,8 +667,8 @@ packages:
   tslib@2.7.0:
     resolution: {integrity: sha512-gLXCKdN1/j47AiHiOkJN69hJmcbGTHI0ImLmbYLHykhgeN0jVGola9yVjFgzCUklsZQMW55o+dW7IXv3RCXDzA==}
 
-  tslib@2.8.1:
-    resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
+  tslib@2.9.1:
+    resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
   tunnel-agent@0.6.0:
     resolution: {integrity: sha512-McnNiV1l8RYeY8tBgEpuodCC1mLUdbSN+CYBL7kJsJNInOP8UjDDEwdk6Mw60vdLLrr5NHKZhMAOSrR2NZuQ+w==}
@@ -682,8 +682,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.17.1:
-    resolution: {integrity: sha512-6XQFvXTkbfUOZOKKILFG1PDK2NDQs4azKQl26T0YS5CxqWLgXajbPZ+h4gZekJyRqFU8pvnbAbbs/3TgRPy+GQ==}
+  ws@8.21.0:
+    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -696,41 +696,41 @@ packages:
 
 snapshots:
 
-  '@0xsequence/abi@2.3.37': {}
+  '@0xsequence/abi@2.3.47': {}
 
-  '@0xsequence/core@2.3.37(ethers@6.16.0)':
+  '@0xsequence/core@2.3.47(ethers@6.17.0)':
     dependencies:
-      '@0xsequence/abi': 2.3.37
-      '@0xsequence/utils': 2.3.37(ethers@6.16.0)
-      ethers: 6.16.0
+      '@0xsequence/abi': 2.3.47
+      '@0xsequence/utils': 2.3.47(ethers@6.17.0)
+      ethers: 6.17.0
 
-  '@0xsequence/indexer@2.3.37': {}
+  '@0xsequence/indexer@2.3.47': {}
 
-  '@0xsequence/network@2.3.37(ethers@6.16.0)':
+  '@0xsequence/network@2.3.47(ethers@6.17.0)':
     dependencies:
-      '@0xsequence/core': 2.3.37(ethers@6.16.0)
-      '@0xsequence/indexer': 2.3.37
-      '@0xsequence/relayer': 2.3.37(ethers@6.16.0)
-      '@0xsequence/utils': 2.3.37(ethers@6.16.0)
-      ethers: 6.16.0
+      '@0xsequence/core': 2.3.47(ethers@6.17.0)
+      '@0xsequence/indexer': 2.3.47
+      '@0xsequence/relayer': 2.3.47(ethers@6.17.0)
+      '@0xsequence/utils': 2.3.47(ethers@6.17.0)
+      ethers: 6.17.0
 
-  '@0xsequence/relayer@2.3.37(ethers@6.16.0)':
+  '@0xsequence/relayer@2.3.47(ethers@6.17.0)':
     dependencies:
-      '@0xsequence/abi': 2.3.37
-      '@0xsequence/core': 2.3.37(ethers@6.16.0)
-      '@0xsequence/utils': 2.3.37(ethers@6.16.0)
-      ethers: 6.16.0
+      '@0xsequence/abi': 2.3.47
+      '@0xsequence/core': 2.3.47(ethers@6.17.0)
+      '@0xsequence/utils': 2.3.47(ethers@6.17.0)
+      ethers: 6.17.0
 
-  '@0xsequence/utils@2.3.37(ethers@6.16.0)':
+  '@0xsequence/utils@2.3.47(ethers@6.17.0)':
     dependencies:
-      ethers: 6.16.0
-      js-base64: 3.7.8
+      ethers: 6.17.0
+      js-base64: 3.9.7
 
-  '@adraffy/ens-normalize@1.10.1': {}
+  '@adraffy/ens-normalize@1.11.1': {}
 
-  '@emnapi/runtime@1.7.1':
+  '@emnapi/runtime@1.11.3':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
     optional: true
 
   '@esbuild/aix-ppc64@0.25.12':
@@ -877,7 +877,7 @@ snapshots:
 
   '@img/sharp-wasm32@0.33.5':
     dependencies:
-      '@emnapi/runtime': 1.7.1
+      '@emnapi/runtime': 1.11.3
     optional: true
 
   '@img/sharp-win32-ia32@0.33.5':
@@ -1069,15 +1069,15 @@ snapshots:
       '@esbuild/win32-x64': 0.25.12
     optional: true
 
-  ethers@6.16.0:
+  ethers@6.17.0:
     dependencies:
-      '@adraffy/ens-normalize': 1.10.1
+      '@adraffy/ens-normalize': 1.11.1
       '@noble/curves': 1.2.0
       '@noble/hashes': 1.3.2
       '@types/node': 22.7.5
       aes-js: 4.0.0-beta.5
       tslib: 2.7.0
-      ws: 8.17.1
+      ws: 8.21.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -1121,16 +1121,16 @@ snapshots:
   is-number@7.0.0:
     optional: true
 
-  js-base64@3.7.8: {}
-
-  js-yaml@4.1.1:
-    dependencies:
-      argparse: 2.0.1
+  js-base64@3.9.7: {}
 
   js-yaml@4.3.1:
     dependencies:
       argparse: 2.0.1
     optional: true
+
+  js-yaml@4.3.2:
+    dependencies:
+      argparse: 2.0.1
 
   keytar@7.9.0:
     dependencies:
@@ -1141,7 +1141,7 @@ snapshots:
   micromatch@4.0.8:
     dependencies:
       braces: 3.0.3
-      picomatch: 2.3.1
+      picomatch: 2.3.2
     optional: true
 
   mimic-response@3.1.0:
@@ -1166,7 +1166,7 @@ snapshots:
 
   node-abi@3.104.0:
     dependencies:
-      semver: 7.7.3
+      semver: 7.8.6
     optional: true
 
   node-addon-api@4.3.0:
@@ -1180,7 +1180,7 @@ snapshots:
       wrappy: 1.0.2
     optional: true
 
-  picomatch@2.3.1:
+  picomatch@2.3.2:
     optional: true
 
   prebuild-install@7.1.3:
@@ -1192,14 +1192,14 @@ snapshots:
       mkdirp-classic: 0.5.3
       napi-build-utils: 2.0.0
       node-abi: 3.104.0
-      pump: 3.0.3
+      pump: 3.0.4
       rc: 1.2.8
       simple-get: 4.0.1
-      tar-fs: 2.1.5
+      tar-fs: 2.1.6
       tunnel-agent: 0.6.0
     optional: true
 
-  pump@3.0.3:
+  pump@3.0.4:
     dependencies:
       end-of-stream: 1.4.5
       once: 1.4.0
@@ -1223,16 +1223,16 @@ snapshots:
   safe-buffer@5.2.1:
     optional: true
 
-  semver@7.7.3: {}
-
   semver@7.7.4:
     optional: true
+
+  semver@7.8.6: {}
 
   sharp@0.33.5:
     dependencies:
       color: 4.2.3
       detect-libc: 2.1.2
-      semver: 7.7.3
+      semver: 7.8.6
     optionalDependencies:
       '@img/sharp-darwin-arm64': 0.33.5
       '@img/sharp-darwin-x64': 0.33.5
@@ -1276,11 +1276,11 @@ snapshots:
   strip-json-comments@2.0.1:
     optional: true
 
-  tar-fs@2.1.5:
+  tar-fs@2.1.6:
     dependencies:
       chownr: 1.1.4
       mkdirp-classic: 0.5.3
-      pump: 3.0.3
+      pump: 3.0.4
       tar-stream: 2.2.0
     optional: true
 
@@ -1300,7 +1300,7 @@ snapshots:
 
   tslib@2.7.0: {}
 
-  tslib@2.8.1:
+  tslib@2.9.1:
     optional: true
 
   tunnel-agent@0.6.0:
@@ -1316,4 +1316,4 @@ snapshots:
   wrappy@1.0.2:
     optional: true
 
-  ws@8.17.1: {}
+  ws@8.21.0: {}
